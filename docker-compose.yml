@@ -1,0 +1,16 @@
+services:
+  workflow-api:
+    build: .
+    env_file:
+      - path: .env
+        required: false
+    ports:
+      - "8001:8000"
+    environment:
+      WORKFLOW_DB_PATH: /app/data/workflows.db
+      WORKFLOW_EVAL_PATH: /app/eval/scenarios.json
+    volumes:
+      - workflow-data:/app/data
+
+volumes:
+  workflow-data:

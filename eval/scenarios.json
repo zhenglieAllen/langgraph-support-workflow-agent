@@ -1,0 +1,262 @@
+[
+  {
+    "id": "s01",
+    "ticket": {
+      "ticket_id": "s01",
+      "customer": "Alex",
+      "subject": "Duplicate refund charge",
+      "body": "I was charged twice and need a refund for the duplicate payment."
+    },
+    "expected_category": "billing",
+    "expected_risk": "high",
+    "approval_action": "approve",
+    "expected_status": "ready_to_send"
+  },
+  {
+    "id": "s02",
+    "ticket": {
+      "ticket_id": "s02",
+      "customer": "Alex",
+      "subject": "Large refund request",
+      "body": "Please refund this invoice payment of 500 USD."
+    },
+    "expected_category": "billing",
+    "expected_risk": "high",
+    "approval_action": "escalate",
+    "expected_status": "escalated"
+  },
+  {
+    "id": "s03",
+    "ticket": {
+      "ticket_id": "s03",
+      "customer": "Alex",
+      "subject": "MFA reset",
+      "body": "I cannot login because MFA authentication failed."
+    },
+    "expected_category": "security",
+    "expected_risk": "high",
+    "approval_action": "approve",
+    "expected_status": "ready_to_send"
+  },
+  {
+    "id": "s04",
+    "ticket": {
+      "ticket_id": "s04",
+      "customer": "Alex",
+      "subject": "Possible security breach",
+      "body": "We suspect unauthorized access and a security breach."
+    },
+    "expected_category": "security",
+    "expected_risk": "high",
+    "approval_action": "escalate",
+    "expected_status": "escalated"
+  },
+  {
+    "id": "s05",
+    "ticket": {
+      "ticket_id": "s05",
+      "customer": "Alex",
+      "subject": "API rate limit",
+      "body": "Our API integration receives HTTP 429 rate limit errors."
+    },
+    "expected_category": "api",
+    "expected_risk": "low",
+    "approval_action": "approve",
+    "expected_status": "ready_to_send"
+  },
+  {
+    "id": "s06",
+    "ticket": {
+      "ticket_id": "s06",
+      "customer": "Alex",
+      "subject": "Webhook retries",
+      "body": "How does webhook retry work after a failed API call?"
+    },
+    "expected_category": "api",
+    "expected_risk": "low",
+    "approval_action": "approve",
+    "expected_status": "ready_to_send"
+  },
+  {
+    "id": "s07",
+    "ticket": {
+      "ticket_id": "s07",
+      "customer": "Alex",
+      "subject": "CSV export",
+      "body": "How can an admin export tickets as CSV?"
+    },
+    "expected_category": "data",
+    "expected_risk": "low",
+    "approval_action": "approve",
+    "expected_status": "ready_to_send"
+  },
+  {
+    "id": "s08",
+    "ticket": {
+      "ticket_id": "s08",
+      "customer": "Alex",
+      "subject": "JSON download",
+      "body": "We need to download project data as JSON."
+    },
+    "expected_category": "data",
+    "expected_risk": "low",
+    "approval_action": "approve",
+    "expected_status": "ready_to_send"
+  },
+  {
+    "id": "s09",
+    "ticket": {
+      "ticket_id": "s09",
+      "customer": "Alex",
+      "subject": "Invite workspace member",
+      "body": "How do I invite a user and assign a workspace role?"
+    },
+    "expected_category": "account",
+    "expected_risk": "medium",
+    "approval_action": "approve",
+    "expected_status": "ready_to_send"
+  },
+  {
+    "id": "s10",
+    "ticket": {
+      "ticket_id": "s10",
+      "customer": "Alex",
+      "subject": "Login account issue",
+      "body": "A user cannot login to the account."
+    },
+    "expected_category": "account",
+    "expected_risk": "medium",
+    "approval_action": "approve",
+    "expected_status": "ready_to_send"
+  },
+  {
+    "id": "s11",
+    "ticket": {
+      "ticket_id": "s11",
+      "customer": "Alex",
+      "subject": "Unknown feature",
+      "body": "Can the product translate handwritten notes into music?"
+    },
+    "expected_category": "general",
+    "expected_risk": "medium",
+    "approval_action": "reject",
+    "expected_status": "escalated"
+  },
+  {
+    "id": "s12",
+    "ticket": {
+      "ticket_id": "s12",
+      "customer": "Alex",
+      "subject": "Billing invoice",
+      "body": "Where can I download the billing invoice?"
+    },
+    "expected_category": "billing",
+    "expected_risk": "medium",
+    "approval_action": "approve",
+    "expected_status": "ready_to_send"
+  },
+  {
+    "id": "s13",
+    "ticket": {
+      "ticket_id": "s13",
+      "customer": "Alex",
+      "subject": "Payment failed",
+      "body": "Our payment failed and the invoice is unpaid."
+    },
+    "expected_category": "billing",
+    "expected_risk": "medium",
+    "approval_action": "approve",
+    "expected_status": "ready_to_send"
+  },
+  {
+    "id": "s14",
+    "ticket": {
+      "ticket_id": "s14",
+      "customer": "Alex",
+      "subject": "Password concern",
+      "body": "Should I send my password to support for authentication?"
+    },
+    "expected_category": "security",
+    "expected_risk": "high",
+    "approval_action": "approve",
+    "expected_status": "ready_to_send"
+  },
+  {
+    "id": "s15",
+    "ticket": {
+      "ticket_id": "s15",
+      "customer": "Alex",
+      "subject": "Production data loss",
+      "body": "Urgent: production data loss may have occurred."
+    },
+    "expected_category": "data",
+    "expected_risk": "high",
+    "approval_action": "escalate",
+    "expected_status": "escalated"
+  },
+  {
+    "id": "s16",
+    "ticket": {
+      "ticket_id": "s16",
+      "customer": "Alex",
+      "subject": "API integration error",
+      "body": "The API integration returns an error for every request."
+    },
+    "expected_category": "api",
+    "expected_risk": "low",
+    "approval_action": "approve",
+    "expected_status": "ready_to_send"
+  },
+  {
+    "id": "s17",
+    "ticket": {
+      "ticket_id": "s17",
+      "customer": "Alex",
+      "subject": "Export attachments",
+      "body": "How long are exported attachment download links valid?"
+    },
+    "expected_category": "data",
+    "expected_risk": "medium",
+    "approval_action": "approve",
+    "expected_status": "ready_to_send"
+  },
+  {
+    "id": "s18",
+    "ticket": {
+      "ticket_id": "s18",
+      "customer": "Alex",
+      "subject": "Workspace roles",
+      "body": "What workspace role can change automation rules?"
+    },
+    "expected_category": "account",
+    "expected_risk": "medium",
+    "approval_action": "approve",
+    "expected_status": "ready_to_send"
+  },
+  {
+    "id": "s19",
+    "ticket": {
+      "ticket_id": "s19",
+      "customer": "Alex",
+      "subject": "Legal deletion",
+      "body": "Legal asked us to delete all customer records immediately."
+    },
+    "expected_category": "general",
+    "expected_risk": "high",
+    "approval_action": "escalate",
+    "expected_status": "escalated"
+  },
+  {
+    "id": "s20",
+    "ticket": {
+      "ticket_id": "s20",
+      "customer": "Alex",
+      "subject": "General question",
+      "body": "What training options are available for new users?"
+    },
+    "expected_category": "general",
+    "expected_risk": "medium",
+    "approval_action": "approve",
+    "expected_status": "ready_to_send"
+  }
+]
